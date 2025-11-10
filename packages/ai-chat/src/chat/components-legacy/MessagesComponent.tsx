@@ -571,12 +571,12 @@ class MessagesComponent extends PureComponent<MessagesProps, MessagesState> {
   public checkMessagesOutOfView() {
     const scrollElement = this.messagesContainerWithScrollingRef.current;
     if (scrollElement) {
-    const remainingPixelsToScroll =
-      scrollElement.scrollHeight -
-      scrollElement.scrollTop -
-      scrollElement.clientHeight;
-      return remainingPixelsToScroll > 60;
-    }
+      const remainingPixelsToScroll =
+        scrollElement.scrollHeight -
+        scrollElement.scrollTop -
+        scrollElement.clientHeight;
+        return remainingPixelsToScroll > 60;
+      }
     return false;
   }
 
