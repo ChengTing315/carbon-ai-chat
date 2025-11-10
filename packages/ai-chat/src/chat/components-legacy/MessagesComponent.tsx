@@ -572,11 +572,11 @@ class MessagesComponent extends PureComponent<MessagesProps, MessagesState> {
     const scrollElement = this.messagesContainerWithScrollingRef.current;
     if (scrollElement) {
       const remainingPixelsToScroll =
-      scrollElement.scrollHeight -
-      scrollElement.scrollTop -
-      scrollElement.clientHeight;
+        scrollElement.scrollHeight -
+        scrollElement.scrollTop -
+        scrollElement.clientHeight;
       return remainingPixelsToScroll > 60;
-      }
+    }
     return false;
   }
 
